@@ -1,8 +1,5 @@
 /*
  * @Description: 实现 USP LR20xx 驱动的 C++ 桥接
- * @Author: LILYGO_L
- * @Date: 2026-07-10 00:00:00
- * @LastEditTime: 2026-11-09 10:05:08
  */
 #include <utility>
 
